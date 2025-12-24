@@ -1,0 +1,86 @@
+/* CategorySelector.css */
+
+.category-selector {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.category-title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Grid for categories */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+/* Buttons */
+.category-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 10px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background-color: #f3f4f6;
+    color: #333;
+}
+
+.category-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Icons */
+.category-icon {
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Labels */
+.category-label {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Example category-specific colors (adjust as needed) */
+.category-funny {
+    background-color: #fef3c7; /* light yellow */
+    color: #b45309;
+}
+
+.category-serious {
+    background-color: #dbeafe; /* light blue */
+    color: #1e3a8a;
+}
+
+.category-weird {
+    background-color: #fde2ff; /* light purple */
+    color: #6b21a8;
+}
+
+.category-random {
+    background-color: #d1fae5; /* light green */
+    color: #065f46;
+}
+
+/* Optional: active/focus states */
+.category-button:focus {
+    outline: 2px solid #ef4444;
+    outline-offset: 2px;
+}
